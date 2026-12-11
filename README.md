@@ -186,3 +186,4 @@ Sugestões, erros e melhorias são bem-vindos pelas [Issues](https://github.com/
 - **ID OSM:** [raphaelmirc](https://www.openstreetmap.org/user/raphaelmirc)
 - **Licença:** GPL v2 ou posterior (como o JOSM)
 - [MapasLivre](https://github.com/mapaslivre) / UMBRAOSM
+# BairrosDup
