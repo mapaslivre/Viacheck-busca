@@ -8,7 +8,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-VERSION="${VERSION:-1.9.1}"
+VERSION="${VERSION:-1.0}"
 MAINVERSION="19678"
 RELEASE="${JAVA_RELEASE:-17}"
 PKG="org/openstreetmap/josm/plugins/viacheck"

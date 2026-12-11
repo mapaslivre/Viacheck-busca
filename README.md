@@ -1,6 +1,6 @@
 # ViaCheck-Busca (Overpass) — plugin para o JOSM
 
-**Versão 1.9.1** · Java 17+ · JOSM 19678+ · Licença GPL v2 ou posterior
+**Versão 1.0** · Java 17+ · JOSM 19678+ · Licença GPL v2 ou posterior
 
 Plugin do [JOSM](https://josm.openstreetmap.de/) para **QA de nomes de vias e CEPs do OpenStreetMap no Brasil**. Ele busca problemas por **estado, município ou bairro** via Overpass, sem precisar baixar dados antes, e abre as vias no JOSM ou no iD para o mapeador corrigir. As correções são sempre **revisadas pelo mapeador** antes de serem aplicadas.
 
@@ -19,6 +19,7 @@ O arquivo do plugin é `viacheck.jar` (identificador interno `viacheck`). O nome
 ### Manualmente
 
 1. Baixe o **`viacheck.jar`** na página de **[Releases](https://github.com/mapaslivre/Viacheck-busca/releases/latest)**. Link direto: <https://github.com/mapaslivre/Viacheck-busca/releases/latest/download/viacheck.jar>
+   - Versão 1.0: <https://github.com/mapaslivre/Viacheck-busca/releases/download/v1.0/viacheck.jar>
 2. Copie o arquivo para a pasta de plugins do JOSM:
 
 | Sistema | Pasta |
@@ -135,7 +136,7 @@ chmod +x build.sh
 O script roda os testes das regras, baixa o `josm-tested.jar` para `lib/` (só na primeira vez) e gera **`dist/viacheck.jar`**. Para usar um JOSM local ou mudar a versão:
 
 ```bash
-JOSM_JAR=/opt/josm/josm.jar VERSION=1.9.2 ./build.sh
+JOSM_JAR=/opt/josm/josm.jar VERSION=1.1 ./build.sh
 ```
 
 ## Estrutura
@@ -153,14 +154,11 @@ JOSM_JAR=/opt/josm/josm.jar VERSION=1.9.2 ./build.sh
 
 ## Novidades
 
-### 1.9.1
+### 1.0
+- Primeira versão publicada no GitHub, com código-fonte, README e licença GPL v2.
 - Menu próprio **ViaCheck-Busca** na barra de menus, com a busca e, logo abaixo, **Sobre o ViaCheck-Busca...**. A janela de busca também tem um botão **Sobre**.
-- Removido o botão **Selecionar todos e corrigir em lote**. Para corrigir tudo, use **Selecionar todos os resultados** e depois **Aplicar correção (selecionadas)**. A revisão continua obrigatória.
-- Código-fonte publicado no GitHub, com README e licença GPL v2.
-
-### 1.9.0
-- CEP passou a ser uma consulta normal, com caixas na lista de consultas.
-- Correção com revisão para todas as consultas.
+- Busca por estado, município e bairro via Overpass, com as verificações de nomes de vias e CEPs listadas acima.
+- Correção com revisão obrigatória antes de aplicar: **Selecionar todos os resultados** e **Aplicar correção (selecionadas)**.
 
 ---
 
